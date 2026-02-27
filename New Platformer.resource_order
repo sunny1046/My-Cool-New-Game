@@ -1,0 +1,18 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Objects","order":5,"path":"folders/Objects.yy",},
+    {"name":"Sprites","order":6,"path":"folders/Sprites.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"OurCheckpoint","order":5,"path":"objects/OurCheckpoint/OurCheckpoint.yy",},
+    {"name":"OurFlag","order":3,"path":"objects/OurFlag/OurFlag.yy",},
+    {"name":"OurPlatform","order":1,"path":"objects/OurPlatform/OurPlatform.yy",},
+    {"name":"OurSpikes","order":4,"path":"objects/OurSpikes/OurSpikes.yy",},
+    {"name":"Room2","order":7,"path":"rooms/Room2/Room2.yy",},
+    {"name":"Background","order":6,"path":"sprites/Background/Background.yy",},
+    {"name":"Checkpoint","order":7,"path":"sprites/Checkpoint/Checkpoint.yy",},
+    {"name":"Platform","order":5,"path":"sprites/Platform/Platform.yy",},
+    {"name":"Spikes","order":3,"path":"sprites/Spikes/Spikes.yy",},
+    {"name":"Sprite3","order":4,"path":"sprites/Sprite3/Sprite3.yy",},
+  ],
+}
