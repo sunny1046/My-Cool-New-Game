@@ -5,6 +5,7 @@
   ],
   "ResourceOrderSettings":[
     {"name":"OurCheckpoint","order":5,"path":"objects/OurCheckpoint/OurCheckpoint.yy",},
+    {"name":"OurFinalFlag","order":6,"path":"objects/OurFinalFlag/OurFinalFlag.yy",},
     {"name":"OurFlag","order":3,"path":"objects/OurFlag/OurFlag.yy",},
     {"name":"OurPlatform","order":1,"path":"objects/OurPlatform/OurPlatform.yy",},
     {"name":"OurSpikes","order":4,"path":"objects/OurSpikes/OurSpikes.yy",},

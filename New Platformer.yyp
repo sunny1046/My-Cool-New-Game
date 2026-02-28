@@ -23,6 +23,7 @@
   "name":"New Platformer",
   "resources":[
     {"id":{"name":"OurCheckpoint","path":"objects/OurCheckpoint/OurCheckpoint.yy",},},
+    {"id":{"name":"OurFinalFlag","path":"objects/OurFinalFlag/OurFinalFlag.yy",},},
     {"id":{"name":"OurFlag","path":"objects/OurFlag/OurFlag.yy",},},
     {"id":{"name":"OurPlatform","path":"objects/OurPlatform/OurPlatform.yy",},},
     {"id":{"name":"OurPLayer","path":"objects/OurPLayer/OurPLayer.yy",},},

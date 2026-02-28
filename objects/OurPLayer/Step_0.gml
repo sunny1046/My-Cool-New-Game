@@ -76,3 +76,12 @@ if (place_meeting(x, y, OurSpikes))
         room_restart();
     }
 }
+
+if (place_meeting(x, y, OurFinalFlag))
+{
+    // Reset checkpoint so player starts fresh
+    global.active_checkpoint_id = noone;
+
+    // Go back to Room 1
+    room_goto(Room1);
+}
